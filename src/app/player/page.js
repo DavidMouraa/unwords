@@ -7,7 +7,8 @@ import { useRouter } from "next/navigation";
 export default function Player() {
   const router = useRouter()
 
-  function previusPage() {
+  function previusPage(event) {
+    event.stopPropagation()
     router.back()
   }
 

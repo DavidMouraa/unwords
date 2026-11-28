@@ -25,6 +25,8 @@ export default function Render() {
     return () => window.removeEventListener("click", advanceToNextSection)
   }, [nextSectionId, playerContentDisplayed])
 
+  if (playerContentDisplayed.includes(undefined)) return
+
   return (
     <div className="flex flex-col max-w-200 w-full text-secondary-500 text-xl">
       {playerContentDisplayed.map((section) => (

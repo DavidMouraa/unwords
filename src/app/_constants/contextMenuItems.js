@@ -136,8 +136,6 @@ const CONTEXT_MENU_ITEMS = {
     action: () => {
       const newVariable = buildVariable("number")
 
-      console.log(newVariable)
-
       addVariable(newVariable)
     }
   },
